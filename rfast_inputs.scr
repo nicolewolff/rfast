@@ -4,11 +4,11 @@
 fns       = earth_refl_demo             # raw   spectrum filename format [w/o .raw extension]
 fnn       = earth_refl_demo_snr20       # noisy spectrum filename format [w/o .dat extension]
 fnr       = earth_refl_demo_snr20_14dim # output retrieval filename format [w/o .h5 extension]
-dirout    =                             # directory to store all outputs
+dirout    = output/testrun/                            # directory to store all outputs
 #
 # syntax for spectral data inputs
 #
-datdir    =                  # path to rfast input data, including hi-res opacities
+datdir    = /Users/nwolff/Desktop/Research/rfast-v6_input_data/                 # path to rfast input data, including hi-res opacities
 opcs      = 2024_midT_1cm-1  # line absorbers collection folder name
 #
 # parameter for selecting different spectral models
